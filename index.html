@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girish Sharma | Economist & Data Analyst</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --bg-color: #f9f9f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: var(--secondary-color);
+            margin-top: 10px;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+
+        .contact-info a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* Sections */
+        section {
+            margin: 40px 0;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* Job Entries */
+        .job-entry, .edu-entry, .project-entry {
+            margin-bottom: 30px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+
+        .company {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: var(--primary-color);
+        }
+
+        .role {
+            font-style: italic;
+            color: var(--secondary-color);
+        }
+
+        .date, .location {
+            font-size: 0.85em;
+            color: #777;
+        }
+
+        ul {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category h3 {
+            font-size: 1.1em;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8em;
+            color: #777;
+            margin-top: 50px;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 600px) {
+            .job-header {
+                flex-direction: column;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Girish Sharma</h1>
+        <div class="subtitle">Economist | Data Analyst | Strategy Consultant</div>
+        <div class="contact-info">
+            <span><i class="fas fa-map-marker-alt"></i> Vancouver, BC</span>
+            <a href="mailto:girishsharma184@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+            <a href="https://www.linkedin.com/in/girishsharma184" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/GirishSharma184" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+    </header>
+
+    <section id="experience">
+        <h2>Professional Experience</h2>
+
+        <div class="job-entry">
+            <div class="job-header">
+                <div><span class="company">Deetken Insight</span> | <span class="role">Consulting Intern</span></div>
+                <div class="date">Oct 2025 - Present | Vancouver, Canada</div>
+            </div>
+            <ul>
+                <li>Developing a demand forecasting model for long-haul pilotage services in BC, incorporating LNG project growth scenarios.</li>
+                <li>Co-leading data analysis and stakeholder engagement for a labour market study on BC’s creative industries.</li>
+            </ul>
+        </div>
+
+        <div class="job-entry">
+            <div class="job-header">
+                <div><span class="company">Metro Vancouver</span> | <span class="role">UBC Sustainability Scholar</span></div>
+                <div class="date">May 2025 – Sept 2025 | Vancouver, Canada</div>
+            </div>
+            <ul>
+                <li>Estimated employment/output impacts of infrastructure investments (BC Step Code, retrofits, heat pumps) across 17 jurisdictions.</li>
+                <li>Findings recognized by leadership and published by UBC; presented at the 2025 Research to Action Conference.</li>
+            </ul>
+        </div>
+
+        <div class="job-entry">
+            <div class="job-header">
+                <div><span class="company">The World Bank Group</span> | <span class="role">Consultant, South Asia Regional Integration</span></div>
+                <div class="date">Dec 2023 – May 2025 | New Delhi (Remote)</div>
+            </div>
+            <ul>
+                <li>Drafted 10 research reports on regional integration, GVC participation, and cross-border energy trade in South Asia/ASEAN.</li>
+                <li>Conducted 10-year trust fund analysis across 20+ donor initiatives and prepared macroeconomic trackers for senior economists.</li>
+                <li>Researched trade digitization bottlenecks to support cross-border convenings between India and Bangladesh.</li>
+            </ul>
+        </div>
+
+        <div class="job-entry">
+            <div class="job-header">
+                <div><span class="company">Strategies2scale</span> | <span class="role">Manager, Strategy and Economics</span></div>
+                <div class="date">Oct 2023 – Jun 2024 | Gurugram, India</div>
+            </div>
+            <ul>
+                <li>Developed demand forecasting models for cargo/passenger flows and conducted capacity utilization assessment of 11 trade check posts.</li>
+                <li>Led social ROI evaluations (INR 350mn initiative) and built NPV forecasts/cost-benefit models.</li>
+                <li>Analyzed COVID-19 impacts on inter-state economics; findings published as a book chapter by Springer.</li>
+            </ul>
+        </div>
+
+        <div class="job-entry">
+            <div class="job-header">
+                <div><span class="company">TresVista Analytics</span> | <span class="role">Research & Investment Analyst (PE)</span></div>
+                <div class="date">Jul 2022 – Sept 2023 | Pune, India</div>
+            </div>
+            <ul>
+                <li>Built revenue share-financing models and monitored monthly performance of 35+ SaaS firms in a U.S. PE portfolio.</li>
+                <li>Automated safety score calculations, reducing screening time by 50%.</li>
+                <li>Supported 3 M&A deals in the education industry via valuation comparables and CIM reviews.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="edu-entry">
+            <div class="job-header">
+                <div><span class="company">University of British Columbia (VSE)</span></div>
+                <div class="date">Aug 2024 – Sept 2025</div>
+            </div>
+            <div><strong>MA Economics</strong> | Grade: 89.7%</div>
+            <div style="font-size: 0.9em; color: #555; margin-top: 5px;">
+                <em>Dissertation: Do Manufacturing Firms Gain from Global Value Chain Participation?</em><br>
+                Research Assistant to Professors Viktoria and Matt (Development/Macro questions).
+            </div>
+        </div>
+
+        <div class="edu-entry">
+            <div class="job-header">
+                <div><span class="company">Symbiosis International University</span></div>
+                <div class="date">Jun 2019 – Jun 2022</div>
+            </div>
+            <div><strong>BSc (Honors) in Economics</strong> | GPA: 8.99/10.0</div>
+            <div style="font-size: 0.9em; color: #555; margin-top: 5px;">
+                Valedictorian and Academic Merit Scholar.
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Academic Projects</h2>
+        
+        <div class="project-entry">
+            <strong>Trade Policy Risk Simulation (MATLAB)</strong>
+            <p>Implemented Eaton-Kortum Ricardian trade model to simulate tariff shocks on welfare, productivity, and trade balances across U.S., Canada, Mexico, and ROW.</p>
+        </div>
+
+        <div class="project-entry">
+            <strong>Firm-Level Productivity & GVCs (STATA & R)</strong>
+            <p>Estimated total factor productivity using Levinsohn-Petrin; applied propensity score matching and staggered DiD to quantify productivity effects of GVC integration.</p>
+        </div>
+
+        <div class="project-entry">
+            <strong>PCA-Based Index Replication (Python)</strong>
+            <p>Used Principal Component Analysis on S&P 500 daily returns; replicated index return profile via optimized weights (top 3 components explained 86% variance).</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Software</h3>
+                <p>Excel (Advanced), PowerPoint, Python, STATA</p>
+            </div>
+            <div class="skill-category">
+                <h3>Quantitative</h3>
+                <p>Panel Data
